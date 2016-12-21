@@ -1,7 +1,8 @@
-= WebKuli Android 테스트 자동화 프레임워크 =
-attachment:webkuli_logo.png
-=== 릴리즈 ===
-소스코드와 바이너리는 '''2015년 9월 말'''에 공개될 예정입니다.
+# **WebKuli Android 테스트 자동화 프레임워크**
+![](http://blogfiles.naver.net/MjAxNjEyMjFfNDAg/MDAxNDgyMjk2Nzk2NTY3.V9w2MnH3aZpNFJ0XjaRlM3GNu-e98AJEnkdompojI1Ig.Q6VaW9FX7fXRi9zGP27xNyD-EnbpXw_rou-Fs8TPEV4g.PNG.hyunjung1226/webkuli_logo.png)
+----
+## 릴리즈 
+소스코드와 바이너리는 '''2017년 상반기'''에 공개될 예정입니다.
 === 소개 ===
 Selenium WebDriver와 Sikuli를 결합시킨 키워드 기반의 테스트 자동화 프레임워크입니다.
  * PC 웹브라우저, 안드로이드 모바일앱, 모바일웹을 지원합니다.
