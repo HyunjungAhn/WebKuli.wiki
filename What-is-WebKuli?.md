@@ -13,18 +13,3 @@ Selenium WebDriver와 Sikuli를 결합시킨 키워드 기반의 테스트 자�
 
 ## Android 구조 
 ![](http://blogfiles.naver.net/MjAxNjEyMjFfODAg/MDAxNDgyMjk2Nzk2NTc3.nZx-CiQ2H5Xv7m7Q-mKQi9NjVXN9f-QpswSXeCpCohsg.5iK8qcc9a2LdP8Km17OwvdoItu8ryEbUDUM9CC1W2xsg.PNG.hyunjung1226/WebKuli_Android.png)
-
-## 설치방법 
- * 다운로드 메뉴에서 최신 파일을 다운로드 받습니다.
- * **WebkuliGuide 세팅 가이드**에 따라 설치합니다.
- * 기본적으로 '''JDK'''가 설치되어 있어야 합니다.
- * 안드로이드 테스트 시에는 '''Android SDK''' 설치되어 있어야 합니다.
-
-## 사용법 
-
-### 가이드 
- * [http://dev.naver.com/projects/webkuli/wiki/AndroidGuide 안드로이드 가이드]
- * [http://dev.naver.com/projects/webkuli/wiki/WebGuide PC웹 가이드]
-
-### 키워드 
- * [http://dev.naver.com/projects/webkuli/wiki/WebkuliKeywordList WebKuli 키워드 리스트]
